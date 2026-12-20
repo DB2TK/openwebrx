@@ -58,7 +58,7 @@ for test in test_browser.py test_accessibility_browser.py test_admin_browser.py;
 done
 ```
 
-GitHub Actions trennt Software- und Browser-Tests. Der erste Lauf auf GitHub steht noch aus.
+GitHub Actions trennt Software- und Browser-Tests. Die Software- und Chromium-Browser-Tests wurden auf GitHub erfolgreich ausgeführt.
 
 ## Debian-Paket nachbauen
 
@@ -72,6 +72,6 @@ Erforderliche SHA256 des Original-DEBs: `e6ed781efb2b3ec58d2012ada88b89453e2b06a
 
 Der Builder prüft Original-DEB, Manifest und unveränderte gepackte Programmdateien, baut das Paket neu und prüft die extrahierten geänderten Dateien. Er installiert nichts und stoppt keine Dienste. Nur unter Linux außerhalb des Live-Systems ausführen.
 
-Der manuell startbare GitHub-Actions-Workflow benötigt eine HTTPS-URL zu genau diesem öffentlichen Original-DEB. Er prüft die SHA256 und legt das Ergebnis als herunterladbares Build-Artefakt ab, ohne ein Release zu veröffentlichen. Der Workflow ist auf GitHub noch nicht erprobt. Für den manuellen Start muss die Workflow-Datei im Standardbranch liegen; `dl0ptb` als Standardbranch lässt den ursprünglichen `master` unverändert.
+Der manuell startbare GitHub-Actions-Workflow benötigt eine HTTPS-URL zu genau diesem öffentlichen Original-DEB. Er prüft die SHA256 und legt das Ergebnis als herunterladbares Build-Artefakt ab, ohne ein Release zu veröffentlichen. Der Debian-Paketbau wurde auf GitHub Actions erfolgreich ausgeführt. Für den manuellen Start muss die Workflow-Datei im Standardbranch liegen; `dl0ptb` als Standardbranch lässt den ursprünglichen `master` unverändert.
 
-**Prüfstand:** 95 Python-Unit-Tests, simulierter SDRplay-V3-Test, JavaScript-Countdown und lokaler DEB-Nachbau unter Linux bestanden. Browser, echte Hardware, Neuinstallation und GitHub-Actions-Ausführung müssen für dieses Integrationspaket noch geprüft werden.
+**Prüfstand:** 95 Python-Unit-Tests, simulierter SDRplay-V3-Test, JavaScript-Countdown und lokaler DEB-Nachbau unter Linux bestanden. GitHub Actions, Chromium-Browser-Tests und Debian-Paketbau wurden erfolgreich geprüft. Hardware- und Neuinstallationstests stehen noch aus.

@@ -58,7 +58,7 @@ for test in test_browser.py test_accessibility_browser.py test_admin_browser.py;
 done
 ```
 
-The browser tests use the Playwright-managed Chromium. GitHub Actions separates software and browser jobs; no hardware is accessed. The initial workflow has not yet been executed on GitHub.
+The browser tests use the Playwright-managed Chromium. GitHub Actions separates software and browser jobs; no hardware is accessed. The software and Chromium browser workflows passed on GitHub Actions.
 
 ## Rebuild the Update 2 Debian package
 
@@ -70,6 +70,6 @@ python3 tools/build_dl0ptb_deb.py /path/to/openwebrx_1.2.134_all.deb ./openwebrx
 
 Required upstream DEB SHA256: `e6ed781efb2b3ec58d2012ada88b89453e2b06a6014f9d5ebfb58529828b5676`.
 
-The helper verifies the original DEB and manifest, checks unchanged packaged program files, builds a new DEB and verifies the extracted modified files. Package metadata can make the final package checksum differ from earlier builds. Run only on Linux, outside the live installation. The manual GitHub Actions rebuild workflow requires an HTTPS URL for that exact public upstream DEB, verifies the hash and makes a downloadable build artifact; it does not create a release. This workflow must be tested before relying on it. Manual dispatch requires the workflow on the fork’s default branch; setting `dl0ptb` as default preserves the upstream `master` branch.
+The helper verifies the original DEB and manifest, checks unchanged packaged program files, builds a new DEB and verifies the extracted modified files. Package metadata can make the final package checksum differ from earlier builds. Run only on Linux, outside the live installation. The manual GitHub Actions rebuild workflow requires an HTTPS URL for that exact public upstream DEB, verifies the hash and makes a downloadable build artifact; it does not create a release. The Debian rebuild workflow has successfully completed on GitHub Actions. Manual dispatch requires the workflow on the fork’s default branch; setting `dl0ptb` as default preserves the upstream `master` branch.
 
-**Validation status:** 95 Python unit tests, simulated SDRplay V3 smoke test, JS countdown test and local DEB rebuild passed on Linux against the integrated source. Browser, real hardware, fresh deployment and GitHub Actions execution remain to be verified for this integration package.
+**Validation status:** 95 Python unit tests, simulated SDRplay V3 smoke test, JS countdown test and local DEB rebuild passed on Linux against the integrated source. GitHub Actions software tests, Chromium browser tests and the Debian rebuild passed. Physical hardware and fresh deployment tests remain open.

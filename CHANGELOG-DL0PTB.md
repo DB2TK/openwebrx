@@ -14,7 +14,7 @@
 - Add bilingual documentation, example configuration and synthetic test fixtures.
 - Point tests at the actual checkout; retain the POSIX security assertion.
 - Configure Linux software/browser CI and a manual, SHA256-pinned Debian rebuild workflow.
-- Validate 95 unit tests, simulated SDRplay V3, JS countdown and local DEB rebuild. GitHub, browser and hardware runs still pending.
+- Validate 95 unit tests, simulated SDRplay V3, JS countdown and local DEB rebuild. GitHub software tests, browser tests and Debian rebuild passed. Physical hardware tests remain open.
 
 ## 1.2.134+dl0ptb.1 (Update 1) — superseded
 
