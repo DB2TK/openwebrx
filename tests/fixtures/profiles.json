@@ -1,0 +1,635 @@
+{
+  "schema": 1,
+  "profiles": {
+    "fixture-rx-1|test-profile-01": {
+      "category": "Test Category 1",
+      "group": "fixture-band-01",
+      "label": "Test Band 01",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 01"
+    },
+    "fixture-rx-2|test-profile-01": {
+      "category": "Test Category 1",
+      "group": "fixture-band-01",
+      "label": "Test Band 01",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 01"
+    },
+    "fixture-rx-2|test-profile-02": {
+      "category": "Test Category 2",
+      "group": "fixture-band-02",
+      "label": "Test Band 02",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 02"
+    },
+    "fixture-rx-3|test-profile-02": {
+      "category": "Test Category 2",
+      "group": "fixture-band-02",
+      "label": "Test Band 02",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 02"
+    },
+    "fixture-rx-3|test-profile-03": {
+      "category": "Test Category 3",
+      "group": "fixture-band-03",
+      "label": "Test Band 03",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 03"
+    },
+    "fixture-rx-4|test-profile-03": {
+      "category": "Test Category 3",
+      "group": "fixture-band-03",
+      "label": "Test Band 03",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 03"
+    },
+    "fixture-rx-4|test-profile-04": {
+      "category": "Test Category 4",
+      "group": "fixture-band-04",
+      "label": "Test Band 04",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 04"
+    },
+    "fixture-rx-5|test-profile-04": {
+      "category": "Test Category 4",
+      "group": "fixture-band-04",
+      "label": "Test Band 04",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 04"
+    },
+    "fixture-rx-5|test-profile-05": {
+      "category": "Test Category 5",
+      "group": "fixture-band-05",
+      "label": "Test Band 05",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 05"
+    },
+    "fixture-rx-6|test-profile-05": {
+      "category": "Test Category 5",
+      "group": "fixture-band-05",
+      "label": "Test Band 05",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 05"
+    },
+    "fixture-rx-6|test-profile-06": {
+      "category": "Test Category 6",
+      "group": "fixture-band-06",
+      "label": "Test Band 06",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 06"
+    },
+    "fixture-rx-1|test-profile-06": {
+      "category": "Test Category 6",
+      "group": "fixture-band-06",
+      "label": "Test Band 06",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 06"
+    },
+    "fixture-rx-1|test-profile-07": {
+      "category": "Test Category 7",
+      "group": "fixture-band-07",
+      "label": "Test Band 07",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 07"
+    },
+    "fixture-rx-2|test-profile-07": {
+      "category": "Test Category 7",
+      "group": "fixture-band-07",
+      "label": "Test Band 07",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 07"
+    },
+    "fixture-rx-2|test-profile-08": {
+      "category": "Test Category 8",
+      "group": "fixture-band-08",
+      "label": "Test Band 08",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 08"
+    },
+    "fixture-rx-3|test-profile-08": {
+      "category": "Test Category 8",
+      "group": "fixture-band-08",
+      "label": "Test Band 08",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 08"
+    },
+    "fixture-rx-3|test-profile-09": {
+      "category": "Test Category 1",
+      "group": "fixture-band-09",
+      "label": "Test Band 09",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 09"
+    },
+    "fixture-rx-4|test-profile-09": {
+      "category": "Test Category 1",
+      "group": "fixture-band-09",
+      "label": "Test Band 09",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 09"
+    },
+    "fixture-rx-4|test-profile-10": {
+      "category": "Test Category 2",
+      "group": "fixture-band-10",
+      "label": "Test Band 10",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 10"
+    },
+    "fixture-rx-5|test-profile-10": {
+      "category": "Test Category 2",
+      "group": "fixture-band-10",
+      "label": "Test Band 10",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 10"
+    },
+    "fixture-rx-5|test-profile-11": {
+      "category": "Test Category 3",
+      "group": "fixture-band-11",
+      "label": "Test Band 11",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 11"
+    },
+    "fixture-rx-6|test-profile-11": {
+      "category": "Test Category 3",
+      "group": "fixture-band-11",
+      "label": "Test Band 11",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 11"
+    },
+    "fixture-rx-6|test-profile-12": {
+      "category": "Test Category 4",
+      "group": "fixture-band-12",
+      "label": "Test Band 12",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 12"
+    },
+    "fixture-rx-1|test-profile-12": {
+      "category": "Test Category 4",
+      "group": "fixture-band-12",
+      "label": "Test Band 12",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 12"
+    },
+    "fixture-rx-1|test-profile-13": {
+      "category": "Test Category 5",
+      "group": "fixture-band-13",
+      "label": "Test Band 13",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 13"
+    },
+    "fixture-rx-2|test-profile-13": {
+      "category": "Test Category 5",
+      "group": "fixture-band-13",
+      "label": "Test Band 13",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 13"
+    },
+    "fixture-rx-2|test-profile-14": {
+      "category": "Test Category 6",
+      "group": "fixture-band-14",
+      "label": "Test Band 14",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 14"
+    },
+    "fixture-rx-3|test-profile-14": {
+      "category": "Test Category 6",
+      "group": "fixture-band-14",
+      "label": "Test Band 14",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 14"
+    },
+    "fixture-rx-3|test-profile-15": {
+      "category": "Test Category 7",
+      "group": "fixture-band-15",
+      "label": "Test Band 15",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 15"
+    },
+    "fixture-rx-4|test-profile-15": {
+      "category": "Test Category 7",
+      "group": "fixture-band-15",
+      "label": "Test Band 15",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 15"
+    },
+    "fixture-rx-4|test-profile-16": {
+      "category": "Test Category 8",
+      "group": "fixture-band-16",
+      "label": "Test Band 16",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 16"
+    },
+    "fixture-rx-5|test-profile-16": {
+      "category": "Test Category 8",
+      "group": "fixture-band-16",
+      "label": "Test Band 16",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 16"
+    },
+    "fixture-rx-5|test-profile-17": {
+      "category": "Test Category 1",
+      "group": "fixture-band-17",
+      "label": "Test Band 17",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 17"
+    },
+    "fixture-rx-6|test-profile-17": {
+      "category": "Test Category 1",
+      "group": "fixture-band-17",
+      "label": "Test Band 17",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 17"
+    },
+    "fixture-rx-6|test-profile-18": {
+      "category": "Test Category 2",
+      "group": "fixture-band-18",
+      "label": "Test Band 18",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 18"
+    },
+    "fixture-rx-1|test-profile-18": {
+      "category": "Test Category 2",
+      "group": "fixture-band-18",
+      "label": "Test Band 18",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 18"
+    },
+    "fixture-rx-1|test-profile-19": {
+      "category": "Test Category 3",
+      "group": "fixture-band-19",
+      "label": "Test Band 19",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 19"
+    },
+    "fixture-rx-2|test-profile-19": {
+      "category": "Test Category 3",
+      "group": "fixture-band-19",
+      "label": "Test Band 19",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 19"
+    },
+    "fixture-rx-2|test-profile-20": {
+      "category": "Test Category 4",
+      "group": "fixture-band-20",
+      "label": "Test Band 20",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 20"
+    },
+    "fixture-rx-3|test-profile-20": {
+      "category": "Test Category 4",
+      "group": "fixture-band-20",
+      "label": "Test Band 20",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 20"
+    },
+    "fixture-rx-3|test-profile-21": {
+      "category": "Test Category 5",
+      "group": "fixture-band-21",
+      "label": "Test Band 21",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 21"
+    },
+    "fixture-rx-4|test-profile-21": {
+      "category": "Test Category 5",
+      "group": "fixture-band-21",
+      "label": "Test Band 21",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 21"
+    },
+    "fixture-rx-4|test-profile-22": {
+      "category": "Test Category 6",
+      "group": "fixture-band-22",
+      "label": "Test Band 22",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 22"
+    },
+    "fixture-rx-5|test-profile-22": {
+      "category": "Test Category 6",
+      "group": "fixture-band-22",
+      "label": "Test Band 22",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 22"
+    },
+    "fixture-rx-5|test-profile-23": {
+      "category": "Test Category 7",
+      "group": "fixture-band-23",
+      "label": "Test Band 23",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 23"
+    },
+    "fixture-rx-6|test-profile-23": {
+      "category": "Test Category 7",
+      "group": "fixture-band-23",
+      "label": "Test Band 23",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 23"
+    },
+    "fixture-rx-6|test-profile-24": {
+      "category": "Test Category 8",
+      "group": "fixture-band-24",
+      "label": "Test Band 24",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 24"
+    },
+    "fixture-rx-1|test-profile-24": {
+      "category": "Test Category 8",
+      "group": "fixture-band-24",
+      "label": "Test Band 24",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 24"
+    },
+    "fixture-rx-1|test-profile-25": {
+      "category": "Test Category 1",
+      "group": "fixture-band-25",
+      "label": "Test Band 25",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 25"
+    },
+    "fixture-rx-2|test-profile-25": {
+      "category": "Test Category 1",
+      "group": "fixture-band-25",
+      "label": "Test Band 25",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 25"
+    },
+    "fixture-rx-2|test-profile-26": {
+      "category": "Test Category 2",
+      "group": "fixture-band-26",
+      "label": "Test Band 26",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 26"
+    },
+    "fixture-rx-3|test-profile-26": {
+      "category": "Test Category 2",
+      "group": "fixture-band-26",
+      "label": "Test Band 26",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 26"
+    },
+    "fixture-rx-3|test-profile-27": {
+      "category": "Test Category 3",
+      "group": "fixture-band-27",
+      "label": "Test Band 27",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 27"
+    },
+    "fixture-rx-4|test-profile-27": {
+      "category": "Test Category 3",
+      "group": "fixture-band-27",
+      "label": "Test Band 27",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 27"
+    },
+    "fixture-rx-4|test-profile-28": {
+      "category": "Test Category 4",
+      "group": "fixture-band-28",
+      "label": "Test Band 28",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 28"
+    },
+    "fixture-rx-5|test-profile-28": {
+      "category": "Test Category 4",
+      "group": "fixture-band-28",
+      "label": "Test Band 28",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 28"
+    },
+    "fixture-rx-5|test-profile-29": {
+      "category": "Test Category 5",
+      "group": "fixture-band-29",
+      "label": "Test Band 29",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 29"
+    },
+    "fixture-rx-6|test-profile-29": {
+      "category": "Test Category 5",
+      "group": "fixture-band-29",
+      "label": "Test Band 29",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 29"
+    },
+    "fixture-rx-6|test-profile-30": {
+      "category": "Test Category 6",
+      "group": "fixture-band-30",
+      "label": "Test Band 30",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 30"
+    },
+    "fixture-rx-1|test-profile-30": {
+      "category": "Test Category 6",
+      "group": "fixture-band-30",
+      "label": "Test Band 30",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 30"
+    },
+    "fixture-rx-1|test-profile-31": {
+      "category": "Test Category 7",
+      "group": "fixture-band-31",
+      "label": "Test Band 31",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 31"
+    },
+    "fixture-rx-2|test-profile-31": {
+      "category": "Test Category 7",
+      "group": "fixture-band-31",
+      "label": "Test Band 31",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 31"
+    },
+    "fixture-rx-2|test-profile-32": {
+      "category": "Test Category 8",
+      "group": "fixture-band-32",
+      "label": "Test Band 32",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 32"
+    },
+    "fixture-rx-3|test-profile-32": {
+      "category": "Test Category 8",
+      "group": "fixture-band-32",
+      "label": "Test Band 32",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 32"
+    },
+    "fixture-rx-3|test-profile-33": {
+      "category": "Test Category 1",
+      "group": "fixture-band-33",
+      "label": "Test Band 33",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 33"
+    },
+    "fixture-rx-4|test-profile-33": {
+      "category": "Test Category 1",
+      "group": "fixture-band-33",
+      "label": "Test Band 33",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 33"
+    },
+    "fixture-rx-4|test-profile-34": {
+      "category": "Test Category 2",
+      "group": "fixture-band-34",
+      "label": "Test Band 34",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 34"
+    },
+    "fixture-rx-5|test-profile-34": {
+      "category": "Test Category 2",
+      "group": "fixture-band-34",
+      "label": "Test Band 34",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 34"
+    },
+    "fixture-rx-5|test-profile-35": {
+      "category": "Test Category 3",
+      "group": "fixture-band-35",
+      "label": "Test Band 35",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 35"
+    },
+    "fixture-rx-6|test-profile-35": {
+      "category": "Test Category 3",
+      "group": "fixture-band-35",
+      "label": "Test Band 35",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 35"
+    },
+    "fixture-rx-6|test-profile-36": {
+      "category": "Test Category 4",
+      "group": "fixture-band-36",
+      "label": "Test Band 36",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 36"
+    },
+    "fixture-rx-1|test-profile-36": {
+      "category": "Test Category 4",
+      "group": "fixture-band-36",
+      "label": "Test Band 36",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 36"
+    },
+    "fixture-rx-1|test-profile-37": {
+      "category": "Test Category 5",
+      "group": "fixture-band-37",
+      "label": "Test Band 37",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 37"
+    },
+    "fixture-rx-2|test-profile-37": {
+      "category": "Test Category 5",
+      "group": "fixture-band-37",
+      "label": "Test Band 37",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 37"
+    },
+    "fixture-rx-2|test-profile-38": {
+      "category": "Test Category 6",
+      "group": "fixture-band-38",
+      "label": "Test Band 38",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 38"
+    },
+    "fixture-rx-3|test-profile-38": {
+      "category": "Test Category 6",
+      "group": "fixture-band-38",
+      "label": "Test Band 38",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 38"
+    },
+    "fixture-rx-3|test-profile-39": {
+      "category": "Test Category 7",
+      "group": "fixture-band-39",
+      "label": "Test Band 39",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 39"
+    },
+    "fixture-rx-4|test-profile-40": {
+      "category": "Test Category 8",
+      "group": "fixture-band-40",
+      "label": "Test Band 40",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 40"
+    },
+    "fixture-rx-5|test-profile-41": {
+      "category": "Test Category 1",
+      "group": "fixture-band-41",
+      "label": "Test Band 41",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 41"
+    },
+    "fixture-rx-6|test-profile-42": {
+      "category": "Test Category 2",
+      "group": "fixture-band-42",
+      "label": "Test Band 42",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 42"
+    },
+    "fixture-rx-1|test-profile-43": {
+      "category": "Test Category 3",
+      "group": "fixture-band-43",
+      "label": "Test Band 43",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 43"
+    },
+    "fixture-rx-2|test-profile-44": {
+      "category": "Test Category 4",
+      "group": "fixture-band-44",
+      "label": "Test Band 44",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 44"
+    },
+    "fixture-rx-3|test-profile-45": {
+      "category": "Test Category 5",
+      "group": "fixture-band-45",
+      "label": "Test Band 45",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 45"
+    },
+    "fixture-rx-4|test-profile-46": {
+      "category": "Test Category 6",
+      "group": "fixture-band-46",
+      "label": "Test Band 46",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 46"
+    },
+    "fixture-rx-5|test-profile-47": {
+      "category": "Test Category 7",
+      "group": "fixture-band-47",
+      "label": "Test Band 47",
+      "receiver": "Test Receiver 5",
+      "native_name": "Test Receiver 5 Test Band 47"
+    },
+    "fixture-rx-6|test-profile-48": {
+      "category": "Test Category 8",
+      "group": "fixture-band-48",
+      "label": "Test Band 48",
+      "receiver": "Test Receiver 6",
+      "native_name": "Test Receiver 6 Test Band 48"
+    },
+    "fixture-rx-1|test-profile-49": {
+      "category": "Test Category 1",
+      "group": "fixture-band-49",
+      "label": "Test Band 49",
+      "receiver": "Test Receiver 1",
+      "native_name": "Test Receiver 1 Test Band 49"
+    },
+    "fixture-rx-2|test-profile-50": {
+      "category": "Test Category 2",
+      "group": "fixture-band-50",
+      "label": "Test Band 50",
+      "receiver": "Test Receiver 2",
+      "native_name": "Test Receiver 2 Test Band 50"
+    },
+    "fixture-rx-3|test-profile-51": {
+      "category": "Test Category 3",
+      "group": "fixture-band-51",
+      "label": "Test Band 51",
+      "receiver": "Test Receiver 3",
+      "native_name": "Test Receiver 3 Test Band 51"
+    },
+    "fixture-rx-4|test-profile-52": {
+      "category": "Test Category 4",
+      "group": "fixture-band-52",
+      "label": "Test Band 52",
+      "receiver": "Test Receiver 4",
+      "native_name": "Test Receiver 4 Test Band 52"
+    }
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "schema": 1,
+  "group_priorities": {
+    "fixture-band-01": [
+      "fixture-rx-2",
+      "fixture-rx-1"
+    ],
+    "fixture-band-02": [
+      "fixture-rx-3",
+      "fixture-rx-2"
+    ],
+    "fixture-band-03": [
+      "fixture-rx-4",
+      "fixture-rx-3"
+    ],
+    "fixture-band-04": [
+      "fixture-rx-5",
+      "fixture-rx-4"
+    ],
+    "fixture-band-05": [
+      "fixture-rx-6",
+      "fixture-rx-5"
+    ],
+    "fixture-band-06": [
+      "fixture-rx-1",
+      "fixture-rx-6"
+    ],
+    "fixture-band-07": [
+      "fixture-rx-2",
+      "fixture-rx-1"
+    ],
+    "fixture-band-08": [
+      "fixture-rx-3",
+      "fixture-rx-2"
+    ],
+    "fixture-band-09": [
+      "fixture-rx-4",
+      "fixture-rx-3"
+    ],
+    "fixture-band-10": [
+      "fixture-rx-5",
+      "fixture-rx-4"
+    ],
+    "fixture-band-11": [
+      "fixture-rx-6",
+      "fixture-rx-5"
+    ],
+    "fixture-band-12": [
+      "fixture-rx-1",
+      "fixture-rx-6"
+    ],
+    "fixture-band-13": [
+      "fixture-rx-2",
+      "fixture-rx-1"
+    ],
+    "fixture-band-14": [
+      "fixture-rx-3",
+      "fixture-rx-2"
+    ],
+    "fixture-band-15": [
+      "fixture-rx-4",
+      "fixture-rx-3"
+    ],
+    "fixture-band-16": [
+      "fixture-rx-5",
+      "fixture-rx-4"
+    ],
+    "fixture-band-17": [
+      "fixture-rx-6",
+      "fixture-rx-5"
+    ],
+    "fixture-band-18": [
+      "fixture-rx-1",
+      "fixture-rx-6"
+    ],
+    "fixture-band-19": [
+      "fixture-rx-2",
+      "fixture-rx-1"
+    ],
+    "fixture-band-20": [
+      "fixture-rx-3",
+      "fixture-rx-2"
+    ],
+    "fixture-band-21": [
+      "fixture-rx-4",
+      "fixture-rx-3"
+    ],
+    "fixture-band-22": [
+      "fixture-rx-5",
+      "fixture-rx-4"
+    ],
+    "fixture-band-23": [
+      "fixture-rx-6",
+      "fixture-rx-5"
+    ],
+    "fixture-band-24": [
+      "fixture-rx-1",
+      "fixture-rx-6"
+    ],
+    "fixture-band-25": [
+      "fixture-rx-2",
+      "fixture-rx-1"
+    ],
+    "fixture-band-26": [
+      "fixture-rx-3",
+      "fixture-rx-2"
+    ],
+    "fixture-band-27": [
+      "fixture-rx-4",
+      "fixture-rx-3"
+    ],
+    "fixture-band-28": [
+      "fixture-rx-5",
+      "fixture-rx-4"
+    ],
+    "fixture-band-29": [
+      "fixture-rx-6",
+      "fixture-rx-5"
+    ],
+    "fixture-band-30": [
+      "fixture-rx-1",
+      "fixture-rx-6"
+    ],
+    "fixture-band-31": [
+      "fixture-rx-2",
+      "fixture-rx-1"
+    ],
+    "fixture-band-32": [
+      "fixture-rx-3",
+      "fixture-rx-2"
+    ],
+    "fixture-band-33": [
+      "fixture-rx-4",
+      "fixture-rx-3"
+    ],
+    "fixture-band-34": [
+      "fixture-rx-5",
+      "fixture-rx-4"
+    ],
+    "fixture-band-35": [
+      "fixture-rx-6",
+      "fixture-rx-5"
+    ],
+    "fixture-band-36": [
+      "fixture-rx-1",
+      "fixture-rx-6"
+    ],
+    "fixture-band-37": [
+      "fixture-rx-2",
+      "fixture-rx-1"
+    ],
+    "fixture-band-38": [
+      "fixture-rx-3",
+      "fixture-rx-2"
+    ],
+    "fixture-band-39": [
+      "fixture-rx-3"
+    ],
+    "fixture-band-40": [
+      "fixture-rx-4"
+    ],
+    "fixture-band-41": [
+      "fixture-rx-5"
+    ],
+    "fixture-band-42": [
+      "fixture-rx-6"
+    ],
+    "fixture-band-43": [
+      "fixture-rx-1"
+    ],
+    "fixture-band-44": [
+      "fixture-rx-2"
+    ],
+    "fixture-band-45": [
+      "fixture-rx-3"
+    ],
+    "fixture-band-46": [
+      "fixture-rx-4"
+    ],
+    "fixture-band-47": [
+      "fixture-rx-5"
+    ],
+    "fixture-band-48": [
+      "fixture-rx-6"
+    ],
+    "fixture-band-49": [
+      "fixture-rx-1"
+    ],
+    "fixture-band-50": [
+      "fixture-rx-2"
+    ],
+    "fixture-band-51": [
+      "fixture-rx-3"
+    ],
+    "fixture-band-52": [
+      "fixture-rx-4"
+    ]
+  }
+}

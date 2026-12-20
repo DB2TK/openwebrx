@@ -1,0 +1,2 @@
+// In die bestehende receiver/init.js integrieren (nicht ersetzen).
+Plugins.load('smart_receiver');

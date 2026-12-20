@@ -1,0 +1,53 @@
+name: DL0PTB software tests
+on:
+  push:
+    branches: [dl0ptb, 'feature/**', 'fix/**']
+  pull_request:
+    branches: [dl0ptb]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  software:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Python tests (separate processes)
+        run: |
+          set -e
+          for test in test_guard.py test_ownership.py test_aprs_overlay.py test_configuration.py test_migration_v3.py; do
+            python -m unittest discover -s tests -p "$test"
+          done
+      - name: SDRplay Remote V3 simulated smoke test
+        run: PYTHONPATH="$PWD" python tests/test_sdrplay_remote_v3.py --simulate-csdr
+      - name: Countdown JavaScript
+        run: node tests/test_countdown.js
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install Playwright and its Chromium
+        run: |
+          python -m pip install playwright==1.51.0
+          python -m playwright install --with-deps chromium
+      - name: Browser fixture tests
+        run: |
+          set -e
+          for test in test_browser.py test_accessibility_browser.py test_admin_browser.py; do
+            python "tests/$test"
+          done

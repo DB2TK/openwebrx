@@ -1,0 +1,38 @@
+name: DL0PTB Update 2 Debian rebuild
+on:
+  workflow_dispatch:
+    inputs:
+      original_deb_url:
+        description: HTTPS URL of the exact upstream OpenWebRX+ 1.2.134 all.deb
+        required: true
+        type: string
+permissions:
+  contents: read
+jobs:
+  rebuild:
+    if: github.ref == 'refs/heads/dl0ptb'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch and authenticate by pinned SHA256
+        env:
+          ORIGINAL_DEB_URL: ${{ inputs.original_deb_url }}
+        run: |
+          set -e
+          mkdir -p "$RUNNER_TEMP/dl0ptb"
+          curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --max-time 120 --max-filesize 10000000 --output "$RUNNER_TEMP/dl0ptb/original.deb" -- "$ORIGINAL_DEB_URL"
+          printf '%s  %s\n' 'e6ed781efb2b3ec58d2012ada88b89453e2b06a6014f9d5ebfb58529828b5676' "$RUNNER_TEMP/dl0ptb/original.deb" | sha256sum --check -
+      - name: Rebuild without installing
+        run: |
+          mkdir -p "$RUNNER_TEMP/dl0ptb/output"
+          python tools/build_dl0ptb_deb.py "$RUNNER_TEMP/dl0ptb/original.deb" "$RUNNER_TEMP/dl0ptb/output/openwebrx_1.2.134+dl0ptb.2_all.deb"
+          (cd "$RUNNER_TEMP/dl0ptb/output" && sha256sum *.deb > SHA256SUMS)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dl0ptb-update2-deb
+          path: ${{ runner.temp }}/dl0ptb/output/
+          if-no-files-found: error

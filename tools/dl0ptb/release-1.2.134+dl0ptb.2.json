@@ -1,0 +1,174 @@
+{
+  "files": {
+    "htdocs/openwebrx.js": {
+      "after": "496985c1d2aa9c0d28a6114b526a18d8426f36db05c1c6f8094d73d908fcc677",
+      "before": "e77be089c25942da5821ccb9a7fb2e1ca3a495a325d064cd119fc5a2068c8ec3"
+    },
+    "htdocs/plugins/receiver/smart_receiver/admin.css": {
+      "after": "580c06b4d21fd52f5bee8878d6fea7a7c3bdd7aa87db12dae321ea11f7779f34",
+      "before": null
+    },
+    "htdocs/plugins/receiver/smart_receiver/admin.html": {
+      "after": "f27146a38a0b0638c163700a7feef2f6acef338b6a8e0d212666967649d4043f",
+      "before": null
+    },
+    "htdocs/plugins/receiver/smart_receiver/admin.js": {
+      "after": "eb40874900e16086722bcdac45ece3f00edad8ec1f4b364e60e285e3ba4c1e12",
+      "before": null
+    },
+    "htdocs/plugins/receiver/smart_receiver/profile-link.js": {
+      "after": "5da1a8b04caf9c7c1caccf6632e5da41a6c2d888f4549415a9ae82b75cb07fa3",
+      "before": null
+    },
+    "htdocs/plugins/receiver/smart_receiver/smart_receiver.css": {
+      "after": "07594fd9ecd40b76028a5fd5f4fe784f4b4c63aaeb7eb513f835625a289ba00e",
+      "before": null
+    },
+    "htdocs/plugins/receiver/smart_receiver/smart_receiver.js": {
+      "after": "69557055dc138e5d5a9b1fb118d9ad9850f193f67e87734e3eb4dbfbdb7a9464",
+      "before": null
+    },
+    "htdocs/settings.html": {
+      "after": "83bd6c3bc59279ff1c9fbfb63975bafc840ca119b0b3e60450e3dab51dd2346a",
+      "before": "700974fd7234409235741a5b851ba339d94e0c033e28d7695aa25be0736afaed"
+    },
+    "htdocs/settings/general.html": {
+      "after": "2e94b3ecbfb7996a1681bf4093b3f8c17f8f72cdfe6b9d01c23bb73bc479b1ed",
+      "before": "0a0165bd09de157806a7e91b2bed31a8977b787c44e70cdccbce185dcf8f0b7d"
+    },
+    "owrx/aprs/__init__.py": {
+      "after": "6150a9e97ebc4d56528e80207ba79039e60aa8280399ab72f958da0eb896cafc",
+      "before": "88f4a5ce142499785d49ba1fdb51cb379e8a5a8329d90cedf8f8a75d0965a078"
+    },
+    "owrx/connection.py": {
+      "after": "c3d9a4f00b92857f0a7e87465344d6b9ca1e181019818467b68f6970cb1d8c7f",
+      "before": "bb22862bb9d0e8fd708f7e258a097fc3d56937e08ce973546ae6142684215f73"
+    },
+    "owrx/controllers/status.py": {
+      "after": "11732136a0fd4654cae48a31dc34738fac77a5adf9ca840c432d358f8f0dd07a",
+      "before": "243d59d47ef739d8d3e4f2af02d5046d490db9a24b8dda88fb221e0f98db9a4f"
+    },
+    "owrx/feature.py": {
+      "after": "ca1dce58b8fd0af30e7cfd3462e16799d023768c97006ea4858d28b6d8b6dc65",
+      "before": "7606815d263d035eb5f255a3a4dd8f1e191b1b73e96b641507e332decb9f7a18"
+    },
+    "owrx/http.py": {
+      "after": "7b92c0cf00b3bbc4f5ef38ac5e919088fcb673a85abae27132892fc6c6ed8e53",
+      "before": "4b50e6a08035296572214127402f97d96c98749e58bdac07804629b36b95cb5b"
+    },
+    "owrx/service/__init__.py": {
+      "after": "e88e5f886b50253d0836f4e4b96a37accfe676f9641b588ac4b20cdd4bcc2da8",
+      "before": "b33c41a4417a7835e8810de3471f669f376018690440774c579771ac8af929d4"
+    },
+    "owrx/service/schedule.py": {
+      "after": "e3207d61973be06f4c61087a0c7fd7291b90f1b7365cf78b343fd415bfffb049",
+      "before": "41c7e58ba1eaf29435292c5c5110bab9d4c8fe81efa3bf00396f239d88dd1298"
+    },
+    "owrx/smart_receiver/__init__.py": {
+      "after": "d2aa958fd8af2f431f0359b483cf2de3288e3bad74101d8494751cd35b705fda",
+      "before": null
+    },
+    "owrx/smart_receiver/admin.py": {
+      "after": "c05450cd335bdce161f333f8b618c80a8ca6fabdd902b5c37607182d16a9ce07",
+      "before": null
+    },
+    "owrx/smart_receiver/configuration.py": {
+      "after": "04f57eb24556a16edbd00c4653dbb667f2eacf96c2a981bcbeb5d094d9969c83",
+      "before": null
+    },
+    "owrx/smart_receiver/continuity.py": {
+      "after": "d3708b7babd71b96afe435a800992c0a56e1d88d8f22c3df1a04057c95d53d09",
+      "before": null
+    },
+    "owrx/smart_receiver/guard.py": {
+      "after": "ecf362f0aa6d7b906da8cf2845fb5c5ad62d453b23844a9bd65fd3c92a6d83a2",
+      "before": null
+    },
+    "owrx/smart_receiver/ownership.py": {
+      "after": "0caec235f23db5b10bbadf034aa8cfcb36b8e1ec4f0c9ff87257307ec85a0250",
+      "before": null
+    },
+    "owrx/smart_receiver/receiver.py": {
+      "after": "936b26ee7fba9251ed9b73587545cf617a173d6db5edc20c4474556b49e491f2",
+      "before": null
+    },
+    "owrx/smart_receiver/status.py": {
+      "after": "8ca611d4944f91bd2477688a08724bfa88e9717e992b8b6313f7d23c5a209146",
+      "before": null
+    },
+    "owrx/smart_receiver_guard.py": {
+      "after": "55c4954b82011f6cba4c593eb4a8804d872572a023a88210157476f85808204c",
+      "before": null
+    },
+    "owrx/source/sdrplay_remote.py": {
+      "after": "50a3375f26e44d21ffa29b2c7526e69f1076e6fb5be4165d3928bc6891ba5fd4",
+      "before": null
+    }
+  },
+  "integration": {
+    "aprs": "compressed overlay correction",
+    "sdrplay_remote": "V3.0",
+    "smart_receiver": "V5.5.0-alpha.1",
+    "supersedes": "1.2.134+dl0ptb.1"
+  },
+  "patches": {
+    "0001-smart-receiver-v5.5-alpha1.patch": {
+      "files": [
+        "htdocs/openwebrx.js",
+        "htdocs/plugins/receiver/smart_receiver/admin.css",
+        "htdocs/plugins/receiver/smart_receiver/admin.html",
+        "htdocs/plugins/receiver/smart_receiver/admin.js",
+        "htdocs/plugins/receiver/smart_receiver/profile-link.js",
+        "htdocs/plugins/receiver/smart_receiver/smart_receiver.css",
+        "htdocs/plugins/receiver/smart_receiver/smart_receiver.js",
+        "htdocs/settings/general.html",
+        "htdocs/settings.html",
+        "owrx/connection.py",
+        "owrx/controllers/status.py",
+        "owrx/http.py",
+        "owrx/service/__init__.py",
+        "owrx/service/schedule.py",
+        "owrx/smart_receiver/__init__.py",
+        "owrx/smart_receiver/admin.py",
+        "owrx/smart_receiver/configuration.py",
+        "owrx/smart_receiver/continuity.py",
+        "owrx/smart_receiver/guard.py",
+        "owrx/smart_receiver/ownership.py",
+        "owrx/smart_receiver/receiver.py",
+        "owrx/smart_receiver/status.py",
+        "owrx/smart_receiver_guard.py"
+      ],
+      "sha256": "e0f5822ab7dee03f83ef3ce8e1fc09eb96960daf4f15efa6053388bc5e4f01f7"
+    },
+    "0002-sdrplay-remote-v3.patch": {
+      "files": [
+        "owrx/feature.py",
+        "owrx/source/sdrplay_remote.py"
+      ],
+      "sha256": "f2929b32fa32e180e7d7b8ba7efa73fa60d575cafae02fd56eebbf1aae214955"
+    },
+    "0003-aprs-compressed-overlay.patch": {
+      "files": [
+        "owrx/aprs/__init__.py"
+      ],
+      "sha256": "dc1fa23ac13b2e28ff2a325472bd096735af1decde454700210e51445b534841"
+    }
+  },
+  "target_version": "1.2.134+dl0ptb.2",
+  "unchanged_security_reference": {
+    "htdocs/lib/MessagePanel.js": "a0d107ab54e3fdd52f87a9aaaa0a21675c96725b4f251bd920ce1520c9a127f3",
+    "owrx/controllers/settings/sdr.py": "b0d07202920a6aba0a840563a16993a1d94a0c4e08d1c33781e083c9ae16512e",
+    "owrx/dsp.py": "9d14f77f1fbef04a56756f1c6449e7d7515d0d1a7c62a114fbe4d0e4bb5eae35",
+    "owrx/rigcontrol.py": "494d33a9a253d2db37b4937e0286db96db9095d1e1abbdae2a9858282d246cb0",
+    "owrx/source/soapy_remote.py": "2c988f1565bb201ee49bf37048faaf63f3f4d1f74d6d3c010648099c436da4cc",
+    "owrx/version.py": "b97d5e4eef7cb6cbbf955352d7067d8a173cf9844adc3b5ecfbf5f1484b04201"
+  },
+  "upstream": {
+    "architecture": "all",
+    "filename": "openwebrx_1.2.134_all.deb",
+    "package": "openwebrx",
+    "reference": "Vom Nutzer bereitgestelltes Original-DEB; die 281 regulären owrx/htdocs-Dateien stimmen mit dem bereitgestellten 1.2.134-Master-Archiv bytegenau überein; kein verifizierter Git-Commit.",
+    "sha256": "e6ed781efb2b3ec58d2012ada88b89453e2b06a6014f9d5ebfb58529828b5676",
+    "version": "1.2.134"
+  }
+}

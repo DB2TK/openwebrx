@@ -1,0 +1,682 @@
+{
+  "fixture-rx-1": {
+    "name": "Test Receiver 1",
+    "enabled": true,
+    "profiles": {
+      "test-profile-01": {
+        "name": "Test Band 01",
+        "center_freq": 1000000,
+        "samp_rate": 200000,
+        "start_freq": 1000000,
+        "start_mod": "am"
+      },
+      "test-profile-06": {
+        "name": "Test Band 06",
+        "center_freq": 1500000,
+        "samp_rate": 200000,
+        "start_freq": 1500000,
+        "start_mod": "am"
+      },
+      "test-profile-07": {
+        "name": "Test Band 07",
+        "center_freq": 1600000,
+        "samp_rate": 200000,
+        "start_freq": 1600000,
+        "start_mod": "am"
+      },
+      "test-profile-12": {
+        "name": "Test Band 12",
+        "center_freq": 2100000,
+        "samp_rate": 200000,
+        "start_freq": 2100000,
+        "start_mod": "am"
+      },
+      "test-profile-13": {
+        "name": "Test Band 13",
+        "center_freq": 2200000,
+        "samp_rate": 200000,
+        "start_freq": 2200000,
+        "start_mod": "am"
+      },
+      "test-profile-18": {
+        "name": "Test Band 18",
+        "center_freq": 2700000,
+        "samp_rate": 200000,
+        "start_freq": 2700000,
+        "start_mod": "am"
+      },
+      "test-profile-19": {
+        "name": "Test Band 19",
+        "center_freq": 2800000,
+        "samp_rate": 200000,
+        "start_freq": 2800000,
+        "start_mod": "am"
+      },
+      "test-profile-24": {
+        "name": "Test Band 24",
+        "center_freq": 3300000,
+        "samp_rate": 200000,
+        "start_freq": 3300000,
+        "start_mod": "am"
+      },
+      "test-profile-25": {
+        "name": "Test Band 25",
+        "center_freq": 3400000,
+        "samp_rate": 200000,
+        "start_freq": 3400000,
+        "start_mod": "am"
+      },
+      "test-profile-30": {
+        "name": "Test Band 30",
+        "center_freq": 3900000,
+        "samp_rate": 200000,
+        "start_freq": 3900000,
+        "start_mod": "am"
+      },
+      "test-profile-31": {
+        "name": "Test Band 31",
+        "center_freq": 4000000,
+        "samp_rate": 200000,
+        "start_freq": 4000000,
+        "start_mod": "am"
+      },
+      "test-profile-36": {
+        "name": "Test Band 36",
+        "center_freq": 4500000,
+        "samp_rate": 200000,
+        "start_freq": 4500000,
+        "start_mod": "am"
+      },
+      "test-profile-37": {
+        "name": "Test Band 37",
+        "center_freq": 4600000,
+        "samp_rate": 200000,
+        "start_freq": 4600000,
+        "start_mod": "am"
+      },
+      "test-profile-43": {
+        "name": "Test Band 43",
+        "center_freq": 5200000,
+        "samp_rate": 200000,
+        "start_freq": 5200000,
+        "start_mod": "am"
+      },
+      "test-profile-49": {
+        "name": "Test Band 49",
+        "center_freq": 5800000,
+        "samp_rate": 200000,
+        "start_freq": 5800000,
+        "start_mod": "am"
+      }
+    }
+  },
+  "fixture-rx-2": {
+    "name": "Test Receiver 2",
+    "enabled": true,
+    "profiles": {
+      "test-profile-01": {
+        "name": "Test Band 01",
+        "center_freq": 1000000,
+        "samp_rate": 200000,
+        "start_freq": 1000000,
+        "start_mod": "am"
+      },
+      "test-profile-02": {
+        "name": "Test Band 02",
+        "center_freq": 1100000,
+        "samp_rate": 200000,
+        "start_freq": 1100000,
+        "start_mod": "am"
+      },
+      "test-profile-07": {
+        "name": "Test Band 07",
+        "center_freq": 1600000,
+        "samp_rate": 200000,
+        "start_freq": 1600000,
+        "start_mod": "am"
+      },
+      "test-profile-08": {
+        "name": "Test Band 08",
+        "center_freq": 1700000,
+        "samp_rate": 200000,
+        "start_freq": 1700000,
+        "start_mod": "am"
+      },
+      "test-profile-13": {
+        "name": "Test Band 13",
+        "center_freq": 2200000,
+        "samp_rate": 200000,
+        "start_freq": 2200000,
+        "start_mod": "am"
+      },
+      "test-profile-14": {
+        "name": "Test Band 14",
+        "center_freq": 2300000,
+        "samp_rate": 200000,
+        "start_freq": 2300000,
+        "start_mod": "am"
+      },
+      "test-profile-19": {
+        "name": "Test Band 19",
+        "center_freq": 2800000,
+        "samp_rate": 200000,
+        "start_freq": 2800000,
+        "start_mod": "am"
+      },
+      "test-profile-20": {
+        "name": "Test Band 20",
+        "center_freq": 2900000,
+        "samp_rate": 200000,
+        "start_freq": 2900000,
+        "start_mod": "am"
+      },
+      "test-profile-25": {
+        "name": "Test Band 25",
+        "center_freq": 3400000,
+        "samp_rate": 200000,
+        "start_freq": 3400000,
+        "start_mod": "am"
+      },
+      "test-profile-26": {
+        "name": "Test Band 26",
+        "center_freq": 3500000,
+        "samp_rate": 200000,
+        "start_freq": 3500000,
+        "start_mod": "am"
+      },
+      "test-profile-31": {
+        "name": "Test Band 31",
+        "center_freq": 4000000,
+        "samp_rate": 200000,
+        "start_freq": 4000000,
+        "start_mod": "am"
+      },
+      "test-profile-32": {
+        "name": "Test Band 32",
+        "center_freq": 4100000,
+        "samp_rate": 200000,
+        "start_freq": 4100000,
+        "start_mod": "am"
+      },
+      "test-profile-37": {
+        "name": "Test Band 37",
+        "center_freq": 4600000,
+        "samp_rate": 200000,
+        "start_freq": 4600000,
+        "start_mod": "am"
+      },
+      "test-profile-38": {
+        "name": "Test Band 38",
+        "center_freq": 4700000,
+        "samp_rate": 200000,
+        "start_freq": 4700000,
+        "start_mod": "am"
+      },
+      "test-profile-44": {
+        "name": "Test Band 44",
+        "center_freq": 5300000,
+        "samp_rate": 200000,
+        "start_freq": 5300000,
+        "start_mod": "am"
+      },
+      "test-profile-50": {
+        "name": "Test Band 50",
+        "center_freq": 5900000,
+        "samp_rate": 200000,
+        "start_freq": 5900000,
+        "start_mod": "am"
+      }
+    }
+  },
+  "fixture-rx-3": {
+    "name": "Test Receiver 3",
+    "enabled": true,
+    "profiles": {
+      "test-profile-02": {
+        "name": "Test Band 02",
+        "center_freq": 1100000,
+        "samp_rate": 200000,
+        "start_freq": 1100000,
+        "start_mod": "am"
+      },
+      "test-profile-03": {
+        "name": "Test Band 03",
+        "center_freq": 1200000,
+        "samp_rate": 200000,
+        "start_freq": 1200000,
+        "start_mod": "am"
+      },
+      "test-profile-08": {
+        "name": "Test Band 08",
+        "center_freq": 1700000,
+        "samp_rate": 200000,
+        "start_freq": 1700000,
+        "start_mod": "am"
+      },
+      "test-profile-09": {
+        "name": "Test Band 09",
+        "center_freq": 1800000,
+        "samp_rate": 200000,
+        "start_freq": 1800000,
+        "start_mod": "am"
+      },
+      "test-profile-14": {
+        "name": "Test Band 14",
+        "center_freq": 2300000,
+        "samp_rate": 200000,
+        "start_freq": 2300000,
+        "start_mod": "am"
+      },
+      "test-profile-15": {
+        "name": "Test Band 15",
+        "center_freq": 2400000,
+        "samp_rate": 200000,
+        "start_freq": 2400000,
+        "start_mod": "am"
+      },
+      "test-profile-20": {
+        "name": "Test Band 20",
+        "center_freq": 2900000,
+        "samp_rate": 200000,
+        "start_freq": 2900000,
+        "start_mod": "am"
+      },
+      "test-profile-21": {
+        "name": "Test Band 21",
+        "center_freq": 3000000,
+        "samp_rate": 200000,
+        "start_freq": 3000000,
+        "start_mod": "am"
+      },
+      "test-profile-26": {
+        "name": "Test Band 26",
+        "center_freq": 3500000,
+        "samp_rate": 200000,
+        "start_freq": 3500000,
+        "start_mod": "am"
+      },
+      "test-profile-27": {
+        "name": "Test Band 27",
+        "center_freq": 3600000,
+        "samp_rate": 200000,
+        "start_freq": 3600000,
+        "start_mod": "am"
+      },
+      "test-profile-32": {
+        "name": "Test Band 32",
+        "center_freq": 4100000,
+        "samp_rate": 200000,
+        "start_freq": 4100000,
+        "start_mod": "am"
+      },
+      "test-profile-33": {
+        "name": "Test Band 33",
+        "center_freq": 4200000,
+        "samp_rate": 200000,
+        "start_freq": 4200000,
+        "start_mod": "am"
+      },
+      "test-profile-38": {
+        "name": "Test Band 38",
+        "center_freq": 4700000,
+        "samp_rate": 200000,
+        "start_freq": 4700000,
+        "start_mod": "am"
+      },
+      "test-profile-39": {
+        "name": "Test Band 39",
+        "center_freq": 4800000,
+        "samp_rate": 200000,
+        "start_freq": 4800000,
+        "start_mod": "am"
+      },
+      "test-profile-45": {
+        "name": "Test Band 45",
+        "center_freq": 5400000,
+        "samp_rate": 200000,
+        "start_freq": 5400000,
+        "start_mod": "am"
+      },
+      "test-profile-51": {
+        "name": "Test Band 51",
+        "center_freq": 6000000,
+        "samp_rate": 200000,
+        "start_freq": 6000000,
+        "start_mod": "am"
+      }
+    }
+  },
+  "fixture-rx-4": {
+    "name": "Test Receiver 4",
+    "enabled": true,
+    "profiles": {
+      "test-profile-03": {
+        "name": "Test Band 03",
+        "center_freq": 1200000,
+        "samp_rate": 200000,
+        "start_freq": 1200000,
+        "start_mod": "am"
+      },
+      "test-profile-04": {
+        "name": "Test Band 04",
+        "center_freq": 1300000,
+        "samp_rate": 200000,
+        "start_freq": 1300000,
+        "start_mod": "am"
+      },
+      "test-profile-09": {
+        "name": "Test Band 09",
+        "center_freq": 1800000,
+        "samp_rate": 200000,
+        "start_freq": 1800000,
+        "start_mod": "am"
+      },
+      "test-profile-10": {
+        "name": "Test Band 10",
+        "center_freq": 1900000,
+        "samp_rate": 200000,
+        "start_freq": 1900000,
+        "start_mod": "am"
+      },
+      "test-profile-15": {
+        "name": "Test Band 15",
+        "center_freq": 2400000,
+        "samp_rate": 200000,
+        "start_freq": 2400000,
+        "start_mod": "am"
+      },
+      "test-profile-16": {
+        "name": "Test Band 16",
+        "center_freq": 2500000,
+        "samp_rate": 200000,
+        "start_freq": 2500000,
+        "start_mod": "am"
+      },
+      "test-profile-21": {
+        "name": "Test Band 21",
+        "center_freq": 3000000,
+        "samp_rate": 200000,
+        "start_freq": 3000000,
+        "start_mod": "am"
+      },
+      "test-profile-22": {
+        "name": "Test Band 22",
+        "center_freq": 3100000,
+        "samp_rate": 200000,
+        "start_freq": 3100000,
+        "start_mod": "am"
+      },
+      "test-profile-27": {
+        "name": "Test Band 27",
+        "center_freq": 3600000,
+        "samp_rate": 200000,
+        "start_freq": 3600000,
+        "start_mod": "am"
+      },
+      "test-profile-28": {
+        "name": "Test Band 28",
+        "center_freq": 3700000,
+        "samp_rate": 200000,
+        "start_freq": 3700000,
+        "start_mod": "am"
+      },
+      "test-profile-33": {
+        "name": "Test Band 33",
+        "center_freq": 4200000,
+        "samp_rate": 200000,
+        "start_freq": 4200000,
+        "start_mod": "am"
+      },
+      "test-profile-34": {
+        "name": "Test Band 34",
+        "center_freq": 4300000,
+        "samp_rate": 200000,
+        "start_freq": 4300000,
+        "start_mod": "am"
+      },
+      "test-profile-40": {
+        "name": "Test Band 40",
+        "center_freq": 4900000,
+        "samp_rate": 200000,
+        "start_freq": 4900000,
+        "start_mod": "am"
+      },
+      "test-profile-46": {
+        "name": "Test Band 46",
+        "center_freq": 5500000,
+        "samp_rate": 200000,
+        "start_freq": 5500000,
+        "start_mod": "am"
+      },
+      "test-profile-52": {
+        "name": "Test Band 52",
+        "center_freq": 6100000,
+        "samp_rate": 200000,
+        "start_freq": 6100000,
+        "start_mod": "am"
+      }
+    }
+  },
+  "fixture-rx-5": {
+    "name": "Test Receiver 5",
+    "enabled": true,
+    "profiles": {
+      "test-profile-04": {
+        "name": "Test Band 04",
+        "center_freq": 1300000,
+        "samp_rate": 200000,
+        "start_freq": 1300000,
+        "start_mod": "am"
+      },
+      "test-profile-05": {
+        "name": "Test Band 05",
+        "center_freq": 1400000,
+        "samp_rate": 200000,
+        "start_freq": 1400000,
+        "start_mod": "am"
+      },
+      "test-profile-10": {
+        "name": "Test Band 10",
+        "center_freq": 1900000,
+        "samp_rate": 200000,
+        "start_freq": 1900000,
+        "start_mod": "am"
+      },
+      "test-profile-11": {
+        "name": "Test Band 11",
+        "center_freq": 2000000,
+        "samp_rate": 200000,
+        "start_freq": 2000000,
+        "start_mod": "am"
+      },
+      "test-profile-16": {
+        "name": "Test Band 16",
+        "center_freq": 2500000,
+        "samp_rate": 200000,
+        "start_freq": 2500000,
+        "start_mod": "am"
+      },
+      "test-profile-17": {
+        "name": "Test Band 17",
+        "center_freq": 2600000,
+        "samp_rate": 200000,
+        "start_freq": 2600000,
+        "start_mod": "am"
+      },
+      "test-profile-22": {
+        "name": "Test Band 22",
+        "center_freq": 3100000,
+        "samp_rate": 200000,
+        "start_freq": 3100000,
+        "start_mod": "am"
+      },
+      "test-profile-23": {
+        "name": "Test Band 23",
+        "center_freq": 3200000,
+        "samp_rate": 200000,
+        "start_freq": 3200000,
+        "start_mod": "am"
+      },
+      "test-profile-28": {
+        "name": "Test Band 28",
+        "center_freq": 3700000,
+        "samp_rate": 200000,
+        "start_freq": 3700000,
+        "start_mod": "am"
+      },
+      "test-profile-29": {
+        "name": "Test Band 29",
+        "center_freq": 3800000,
+        "samp_rate": 200000,
+        "start_freq": 3800000,
+        "start_mod": "am"
+      },
+      "test-profile-34": {
+        "name": "Test Band 34",
+        "center_freq": 4300000,
+        "samp_rate": 200000,
+        "start_freq": 4300000,
+        "start_mod": "am"
+      },
+      "test-profile-35": {
+        "name": "Test Band 35",
+        "center_freq": 4400000,
+        "samp_rate": 200000,
+        "start_freq": 4400000,
+        "start_mod": "am"
+      },
+      "test-profile-41": {
+        "name": "Test Band 41",
+        "center_freq": 5000000,
+        "samp_rate": 200000,
+        "start_freq": 5000000,
+        "start_mod": "am"
+      },
+      "test-profile-47": {
+        "name": "Test Band 47",
+        "center_freq": 5600000,
+        "samp_rate": 200000,
+        "start_freq": 5600000,
+        "start_mod": "am"
+      }
+    }
+  },
+  "fixture-rx-6": {
+    "name": "Test Receiver 6",
+    "enabled": true,
+    "profiles": {
+      "test-profile-05": {
+        "name": "Test Band 05",
+        "center_freq": 1400000,
+        "samp_rate": 200000,
+        "start_freq": 1400000,
+        "start_mod": "am"
+      },
+      "test-profile-06": {
+        "name": "Test Band 06",
+        "center_freq": 1500000,
+        "samp_rate": 200000,
+        "start_freq": 1500000,
+        "start_mod": "am"
+      },
+      "test-profile-11": {
+        "name": "Test Band 11",
+        "center_freq": 2000000,
+        "samp_rate": 200000,
+        "start_freq": 2000000,
+        "start_mod": "am"
+      },
+      "test-profile-12": {
+        "name": "Test Band 12",
+        "center_freq": 2100000,
+        "samp_rate": 200000,
+        "start_freq": 2100000,
+        "start_mod": "am"
+      },
+      "test-profile-17": {
+        "name": "Test Band 17",
+        "center_freq": 2600000,
+        "samp_rate": 200000,
+        "start_freq": 2600000,
+        "start_mod": "am"
+      },
+      "test-profile-18": {
+        "name": "Test Band 18",
+        "center_freq": 2700000,
+        "samp_rate": 200000,
+        "start_freq": 2700000,
+        "start_mod": "am"
+      },
+      "test-profile-23": {
+        "name": "Test Band 23",
+        "center_freq": 3200000,
+        "samp_rate": 200000,
+        "start_freq": 3200000,
+        "start_mod": "am"
+      },
+      "test-profile-24": {
+        "name": "Test Band 24",
+        "center_freq": 3300000,
+        "samp_rate": 200000,
+        "start_freq": 3300000,
+        "start_mod": "am"
+      },
+      "test-profile-29": {
+        "name": "Test Band 29",
+        "center_freq": 3800000,
+        "samp_rate": 200000,
+        "start_freq": 3800000,
+        "start_mod": "am"
+      },
+      "test-profile-30": {
+        "name": "Test Band 30",
+        "center_freq": 3900000,
+        "samp_rate": 200000,
+        "start_freq": 3900000,
+        "start_mod": "am"
+      },
+      "test-profile-35": {
+        "name": "Test Band 35",
+        "center_freq": 4400000,
+        "samp_rate": 200000,
+        "start_freq": 4400000,
+        "start_mod": "am"
+      },
+      "test-profile-36": {
+        "name": "Test Band 36",
+        "center_freq": 4500000,
+        "samp_rate": 200000,
+        "start_freq": 4500000,
+        "start_mod": "am"
+      },
+      "test-profile-42": {
+        "name": "Test Band 42",
+        "center_freq": 5100000,
+        "samp_rate": 200000,
+        "start_freq": 5100000,
+        "start_mod": "am"
+      },
+      "test-profile-48": {
+        "name": "Test Band 48",
+        "center_freq": 5700000,
+        "samp_rate": 200000,
+        "start_freq": 5700000,
+        "start_mod": "am"
+      },
+      "unassigned-0": {
+        "name": "Unassigned 0",
+        "center_freq": 500000,
+        "samp_rate": 100000,
+        "start_freq": 500000,
+        "start_mod": "am"
+      },
+      "unassigned-1": {
+        "name": "Unassigned 1",
+        "center_freq": 500000,
+        "samp_rate": 100000,
+        "start_freq": 500000,
+        "start_mod": "am"
+      }
+    }
+  }
+}

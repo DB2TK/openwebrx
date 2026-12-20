@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "settings": {
+    "enabled": true,
+    "mode": "protected",
+    "auto_default": false,
+    "force": false,
+    "notify": true,
+    "hide_disabled": true,
+    "interval": 5,
+    "startup_auto": false,
+    "resume_owner": false,
+    "show_band_limits": true,
+    "compact_ui": true,
+    "collapse_receiver": false,
+    "collapse_live": true,
+    "collapse_details": true,
+    "scroll_panel": true,
+    "remember_ui": true,
+    "owner_timeout": true,
+    "owner_idle_minutes": 20,
+    "owner_warning_seconds": 60,
+    "owner_countdown": true
+  },
+  "categories": [],
+  "bands": [],
+  "assignments": {}
+}
