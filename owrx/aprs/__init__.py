@@ -47,6 +47,10 @@ def getSymbolData(symbol, table):
     return {"symbol": symbol, "table": table, "index": ord(symbol) - 33, "tableindex": ord(table) - 33}
 
 
+class InvalidAprsPosition(ValueError):
+    """A malformed position report received over radio."""
+
+
 class Ax25Parser(PickleModule):
     def process(self, ax25frame):
         control_pid = ax25frame.find(bytes([0x03, 0xF0]))
@@ -207,6 +211,8 @@ class AprsParser(PickleModule):
             ReportingEngine.getSharedInstance().spot(aprsData)
             return aprsData
 
+        except InvalidAprsPosition as error:
+            logger.debug("Ignoring invalid APRS position: %s", error)
         except Exception:
             logger.exception("exception while parsing aprs data")
 
@@ -244,23 +250,43 @@ class AprsParser(PickleModule):
         return hops
 
     def hasCompressedCoordinates(self, raw):
-        return raw[0] == "/" or raw[0] == "\\"
+        # APRS compressed positions may begin with primary/alternate table,
+        # an uppercase letter overlay, or lowercase a-j for numeric overlays.
+        return bool(raw) and (raw[0] in "/\\" or "A" <= raw[0] <= "Z" or "a" <= raw[0] <= "j")
 
     def parseUncompressedCoordinates(self, raw):
-        lat = int(raw[0:2]) + float(raw[2:7]) / 60
+        if len(raw) < 19 or raw[7] not in "NS" or raw[17] not in "EW":
+            raise InvalidAprsPosition("Incomplete or invalid uncompressed position")
+        try:
+            lat_deg, lat_min = int(raw[0:2]), float(raw[2:7])
+            lon_deg, lon_min = int(raw[9:12]), float(raw[12:17])
+        except ValueError as error:
+            raise InvalidAprsPosition("Invalid uncompressed coordinate") from error
+        if not (0 <= lat_deg <= 90 and 0 <= lon_deg <= 180 and
+                0 <= lat_min < 60 and 0 <= lon_min < 60):
+            raise InvalidAprsPosition("Coordinate outside geographic range")
+        lat, lon = lat_deg + lat_min / 60, lon_deg + lon_min / 60
+        if lat > 90 or lon > 180:
+            raise InvalidAprsPosition("Coordinate outside geographic range")
         if raw[7] == "S":
             lat *= -1
-        lon = int(raw[9:12]) + float(raw[12:17]) / 60
         if raw[17] == "W":
             lon *= -1
         return {"lat": lat, "lon": lon, "symbol": getSymbolData(raw[18], raw[8])}
 
     def parseCompressedCoordinates(self, raw):
-        return {
-            "lat": 90 - decodeBase91(raw[1:5]) / 380926,
-            "lon": -180 + decodeBase91(raw[5:9]) / 190463,
-            "symbol": getSymbolData(raw[9], raw[0]),
-        }
+        if (len(raw) < 10 or not self.hasCompressedCoordinates(raw) or
+                not all("!" <= char <= "{" for char in raw[1:9]) or
+                not "!" <= raw[9] <= "~"):
+            raise InvalidAprsPosition("Invalid compressed position")
+        lat = 90 - decodeBase91(raw[1:5]) / 380926
+        lon = -180 + decodeBase91(raw[5:9]) / 190463
+        if not (-90 <= lat <= 90 and -180 <= lon <= 180):
+            raise InvalidAprsPosition("Compressed coordinate outside geographic range")
+        table = raw[0]
+        if "a" <= table <= "j":
+            table = str(ord(table) - ord("a"))
+        return {"lat": lat, "lon": lon, "symbol": getSymbolData(raw[9], table)}
 
     def parseTimestamp(self, raw):
         if raw[6] == "h":
@@ -411,6 +437,10 @@ class AprsParser(PickleModule):
 
     def parseRegularAprsData(self, information):
         if self.hasCompressedCoordinates(information):
+            if len(information) < 13:
+                raise InvalidAprsPosition("Truncated compressed position")
+            if information[10] != " " and not all("!" <= char <= "{" for char in information[10:13]):
+                raise InvalidAprsPosition("Invalid compressed position extension")
             aprsData = self.parseCompressedCoordinates(information[0:10])
             aprsData["type"] = "compressed"
             if information[10] != " ":
