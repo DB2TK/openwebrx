@@ -1,3 +1,4 @@
+from owrx.smart_receiver_guard import operation_gate
 import threading
 from owrx.source import SdrSourceEventClient, SdrSourceState, SdrClientClass
 from owrx.sdr import SdrService
@@ -133,6 +134,19 @@ class ServiceHandler(SdrSourceEventClient):
         self.startupTimer.start()
 
     def updateServices(self):
+        if not self.running:
+            return
+        if not operation_gate.acquire(blocking=False):
+            if self.running:
+                self._scheduleServiceStartup()
+            return
+        try:
+            if self.running:
+                self._updateServicesGuarded()
+        finally:
+            operation_gate.release()
+
+    def _updateServicesGuarded(self):
         def addService(dial, source):
             try:
                 service = self.setupService(dial, source)

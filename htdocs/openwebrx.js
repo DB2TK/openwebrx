@@ -1113,6 +1113,10 @@ function on_ws_recv(evt) {
                             secondary_demod_push_data(value);
                         }
                         break;
+                    case 'smart_receiver':
+                        // Session-specific events; no public ownership identifiers.
+                        document.dispatchEvent(new CustomEvent("dl0ptb:smart-receiver", {detail: json.value}));
+                        break;
                     case 'log_message':
                         divlog(json['value'], true);
                         break;

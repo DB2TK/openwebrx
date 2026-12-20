@@ -27,7 +27,13 @@ class StatusController(ReceiverIdController):
         }
         return stats
 
+    def smartReceiverAction(self):
+        from owrx.smart_receiver.status import smart_receiver_action
+        return smart_receiver_action(self)
+
     def indexAction(self):
+        if self.request.query.get("smart_receiver") == ["1"]:
+            return self.smartReceiverAction()
         pm = Config.get()
         status = {
             "receiver": {

@@ -1,3 +1,4 @@
+from owrx.smart_receiver_guard import operation_gate
 from datetime import datetime, timezone, timedelta
 from owrx.source import SdrSourceEventClient, SdrSourceState, SdrClientClass, SdrBusyState
 from owrx.config import Config
@@ -293,6 +294,17 @@ class ServiceScheduler(SdrSourceEventClient):
         self.source.checkStatus()
 
     def selectProfile(self):
+        if not operation_gate.acquire(blocking=False):
+            self.scheduleSelection()
+            return
+        try:
+            self._selectProfileGuarded()
+        finally:
+            operation_gate.release()
+
+    def _selectProfileGuarded(self):
+        if not self.source.isEnabled() or self.source.isFailed():
+            return
         if self.source.hasClients(SdrClientClass.USER):
             logger.debug("source has active users; not touching")
             return

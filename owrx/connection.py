@@ -16,6 +16,7 @@ from owrx.modes import Modes, DigitalMode
 from owrx.config import Config
 from owrx.waterfall import WaterfallOptions
 from owrx.websocket import Handler
+from owrx.smart_receiver.receiver import SmartReceiverMixin
 from queue import Queue, Full, Empty
 from abc import ABCMeta, abstractmethod
 import json
@@ -119,7 +120,7 @@ class OpenWebRxClient(Client, metaclass=ABCMeta):
         super().close(error)
 
 
-class OpenWebRxReceiverClient(OpenWebRxClient, SdrSourceEventClient):
+class OpenWebRxReceiverClient(SmartReceiverMixin, OpenWebRxClient, SdrSourceEventClient):
     sdr_config_keys = [
         "waterfall_levels",
         "waterfall_auto_level_default_mode",
@@ -157,6 +158,7 @@ class OpenWebRxReceiverClient(OpenWebRxClient, SdrSourceEventClient):
     ]
 
     def __init__(self, conn):
+        self._srInit()
         super().__init__(conn)
 
         self.dsp = None
@@ -289,7 +291,7 @@ class OpenWebRxReceiverClient(OpenWebRxClient, SdrSourceEventClient):
         writeConfig(globalConfig.__dict__())
 
     def onStateChange(self, state: SdrSourceState):
-        if state is SdrSourceState.RUNNING:
+        if not self._sr_closed and state is SdrSourceState.RUNNING:
             self.handleSdrAvailable()
 
     def onFail(self):
@@ -338,26 +340,10 @@ class OpenWebRxReceiverClient(OpenWebRxClient, SdrSourceEventClient):
                             dsp.start()
                         if "params" in message:
                             params = message["params"]
-                            dsp.setProperties(params)
+                            self._srDspProperties(dsp, params, initial=message.get("action") == "start")
 
-                elif message["type"] == "setsdr":
-                    if "params" in message and "sdr" in message["params"]:
-                        self.setSdr(message["params"]["sdr"])
-
-                elif message["type"] == "selectprofile":
-                    if "params" in message and "profile" in message["params"]:
-                        params  = message["params"]
-                        profile = params["profile"].split("|")
-                        self.setProfile(profile[0], profile[1], self._allowed(params))
-
-                elif message["type"] == "setfrequency":
-                    # If the magic key is set in the settings, only allow
-                    # changes if it matches the received key
-                    if "params" in message and "frequency" in message["params"]:
-                        params = message["params"]
-                        freq   = params["frequency"]
-                        if self.stack["allow_center_freq_changes"] and self._allowed(params) and freq >= 0:
-                            self.sdr.setCenterFreq(freq)
+                elif message["type"] in ("setsdr", "selectprofile", "smart_receiver", "setfrequency"):
+                    self._srHandleMessage(message)
 
                 elif message["type"] == "connectionproperties":
                     if "params" in message:
@@ -384,64 +370,6 @@ class OpenWebRxReceiverClient(OpenWebRxClient, SdrSourceEventClient):
         except json.JSONDecodeError:
             logger.warning("message is not json: {0}".format(message))
 
-    def setProfile(self, sdr: str, profile: str, allowed: bool = False):
-        # Set new SDR source
-        self.setSdr(sdr)
-
-        # Locked source's profile can only be changed with a key
-        if self.sdr.isLocked(profile) and not allowed:
-            # Tell client of locked profile
-            self.write_log_message("This profile is locked, keeping current profile.")
-            # Force update back to the current profile
-            self.resetSdr()
-
-        else:
-            # Keep track of frequent profile changes
-            thisChange = time.time()
-            robotScore = 10 - (thisChange - self.lastProfileChange)
-            self.lastProfileChange = thisChange;
-
-            # Keep the robot score
-            if robotScore < 0:
-                self.robotAlert = 0
-            else:
-                self.robotAlert += robotScore
-
-            # If this may be a robot...
-            if self.robotAlert >= 30 and self.stack["bot_ban_enabled"]:
-                # Ban the suspected robot
-                ClientRegistry.getSharedInstance().banClient(self, 60 * 12)
-            else:
-                # Select a new profile
-                self.sdr.activateProfile(profile)
-
-    def setSdr(self, id=None):
-        next = None
-        if id is not None:
-            next = SdrService.getSource(id)
-        if next is None:
-            next = SdrService.getFirstSource()
-
-        # exit condition: no change
-        if next == self.sdr and next is not None:
-            return
-
-        self.stopDsp()
-        self.stack.removeLayerByPriority(0)
-
-        if self.sdr is not None:
-            self.sdr.removeClient(self)
-
-        self.sdr = next
-
-        if next is None:
-            # exit condition: no sdrs available
-            logger.warning("no more SDR devices available")
-            self.handleNoSdrsAvailable()
-            return
-
-        self.sdr.addClient(self)
-
     def resetSdr(self):
         if self.sdr is not None:
             self.stopDsp()
@@ -461,6 +389,7 @@ class OpenWebRxReceiverClient(OpenWebRxClient, SdrSourceEventClient):
         self.write_sdr_error("No SDR Devices available")
 
     def close(self, error: bool = False):
+        self._srClose()
         with self.dspLock:
             self.stopDsp()
             if self.sdr is not None:
@@ -485,7 +414,7 @@ class OpenWebRxReceiverClient(OpenWebRxClient, SdrSourceEventClient):
 
     def getDsp(self):
         with self.dspLock:
-            if self.dsp is None and self.sdr is not None:
+            if not self._sr_closed and self.dsp is None and self.sdr is not None:
                 self.dsp = DspManager(self, self.sdr)
                 self.dsp.setProperties(self.connectionProperties)
             return self.dsp

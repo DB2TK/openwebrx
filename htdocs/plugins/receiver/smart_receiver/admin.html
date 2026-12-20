@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Receiver Manager</title>
+<link rel="stylesheet" href="${document_root}static/css/bootstrap.min.css">
+<link rel="stylesheet" href="${document_root}static/css/admin.css">
+<link rel="stylesheet" href="${document_root}static/plugins/receiver/smart_receiver/admin.css">
+<script defer src="${document_root}static/plugins/receiver/smart_receiver/admin.js"></script>
+</head><body>${header}
+<main class="container sr-admin" id="sr-admin">
+<nav><a href="${document_root}settings">Settings</a> / Smart Receiver Manager</nav>
+<h1>Smart Receiver Manager <small>5.3 alpha 1</small></h1>
+<p id="sr-message" role="status" aria-live="polite">Loading configuration…</p>
+<div id="sr-workspace" hidden>
+<div class="sr-toolbar"><button type="button" id="sr-save" class="btn btn-primary">Apply and save</button> <button type="button" id="sr-reload" class="btn btn-secondary">Reload</button> <button type="button" id="sr-export" class="btn btn-secondary">Export JSON</button> <label class="btn btn-secondary">Import JSON<input type="file" accept=".json,application/json" id="sr-import" hidden></label></div>
+<nav id="sr-tabs" aria-label="Configuration sections"></nav>
+<section id="sr-panel"></section>
+<p class="sr-muted">Changes are staged until Apply and save. Native SDR hardware settings are never written here.</p>
+</div></main></body></html>

@@ -1,0 +1,50 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+#smart-receiver-v1 { display:grid; gap:5px; width:100%; min-width:0; box-sizing:border-box; padding:5px 0; line-height:1.4; font-size:inherit; }
+#smart-receiver-v1 label { display:grid; gap:2px; font-size:inherit; }
+#smart-receiver-v1 select, #smart-receiver-v1 button { width:100%; max-width:100%; min-width:0; box-sizing:border-box; font:inherit; min-height:32px; }
+#smart-receiver-v1 [hidden],#smart-receiver-v1 [role=status]:empty {display:none!important;}
+#smart-receiver-v1 .sr-fields {display:grid;gap:5px;padding:4px 0;min-width:0;}
+#smart-receiver-v1 .sr-classic {display:flex;align-items:center;gap:6px;min-height:28px;}
+#smart-receiver-v1 .sr-classic input {flex:none;}
+#smart-receiver-v1 [role=status] {overflow-wrap:anywhere; border-left:3px solid currentColor; padding-left:6px;}
+#openwebrx-sdr-profiles-listbox.sr-native-hidden { display:none !important; }
+#smart-receiver-v1 summary {cursor:pointer;font-weight:bold;min-height:26px;padding:3px 0;box-sizing:border-box;overflow-wrap:anywhere;}
+#smart-receiver-v1 details:not([open]) > :not(summary){display:none;}
+#smart-receiver-v1 .sr-live {min-width:0;overflow-wrap:anywhere;}
+#smart-receiver-v1 .sr-live-body {display:grid;gap:4px;padding-top:4px;}
+#smart-receiver-v1 .sr-live-row {border:1px solid #aaa;border-radius:4px;padding:5px;line-height:1.4;}
+#smart-receiver-v1 .sr-live-match {font-weight:bold;}
+#smart-receiver-v1 .sr-live-other,#smart-receiver-v1 .sr-live-unknown {font-style:italic;}
+#smart-receiver-v1 .sr-live-extra {padding-top:2px;}
+#smart-receiver-v1 .sr-live-extra .sr-live-row {margin-top:4px;}
+#smart-receiver-v1 .sr-band-limits,#smart-receiver-v1 .sr-active-status,#smart-receiver-v1 .sr-role-status{overflow-wrap:anywhere;min-width:0;}
+#smart-receiver-v1 .sr-active-status{font-weight:bold;}
+#smart-receiver-v1 .sr-live-freshness {display:block;margin-top:3px;font-size:inherit;}
+#smart-receiver-v1:not(.sr-show-details) .sr-technical {display:none;}
+#smart-receiver-v1.sr-compact:not(.sr-show-details) .sr-band-limits {display:none;}
+#smart-receiver-v1.sr-compact {gap:3px;padding-block:2px;}
+#smart-receiver-v1.sr-compact .sr-fields {gap:3px;padding-block:2px;}
+#smart-receiver-v1.sr-compact .sr-live-row {padding:3px;}
+#smart-receiver-v1.sr-compact .sr-live-freshness {font-size:inherit;}
+/* The original right panel is bottom anchored and its height is unconstrained.
+   Scroll the actual controls, retaining the native external plugin stack. */
+#openwebrx-panel-receiver.sr-scroll-enabled {max-width:calc(100vw - 40px);flex-shrink:0;}
+#openwebrx-panel-receiver .sr-panel-scroll {overflow:auto;overscroll-behavior:contain;min-width:0;max-width:100%;box-sizing:border-box;scroll-padding-bottom:6px;}
+#openwebrx-panel-receiver .sr-panel-scroll.sr-pin-frequency {scroll-padding-top:calc(var(--sr-frequency-height, 0px) + 6px);}
+#openwebrx-panel-receiver .sr-pin-frequency > .frequencies-container {position:sticky;top:0;z-index:5;background-color:var(--theme-color2,#575757);}
+#openwebrx-panel-receiver.sr-scroll-enabled .frequencies-container{padding-bottom:3px;}
+#openwebrx-panel-receiver.sr-scroll-enabled .frequencies{min-width:0;}
+#openwebrx-panel-receiver.sr-scroll-enabled .webrx-actual-freq .input-group input{min-width:0;flex:1 1 0;}
+#openwebrx-panel-receiver .sr-panel-scroll:focus-visible,#openwebrx-panel-receiver .sr-panel-scroll :focus-visible,#smart-receiver-v1 :focus-visible{outline:2px solid #fff;outline-offset:-2px;box-shadow:0 0 0 2px #111;}
+@media (max-width:700px){
+ #smart-receiver-v1 select,#smart-receiver-v1 button{min-height:40px;font-size:max(1em,16px);}
+ #smart-receiver-v1 summary{min-height:36px;padding:6px 0;}
+ #smart-receiver-v1 .sr-classic{min-height:36px;}
+}
+
+#smart-receiver-v1 .sr-owner-countdown{font-variant-numeric:tabular-nums;line-height:1.3;}
+#smart-receiver-v1 .sr-owner-countdown.sr-time-warning{font-weight:bold;}
+#smart-receiver-v1 .sr-owner-countdown[hidden]{display:none!important;}
+
+#smart-receiver-v1 .sr-role-row{display:flex;flex-wrap:wrap;align-items:baseline;column-gap:8px;row-gap:2px;min-width:0;}
+#smart-receiver-v1 .sr-owner-countdown{min-width:0;overflow-wrap:anywhere;}

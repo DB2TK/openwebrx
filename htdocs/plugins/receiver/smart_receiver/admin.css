@@ -1,0 +1,23 @@
+/* SPDX-License-Identifier: AGPL-3.0-or-later */
+.sr-admin {padding-top:1.5rem;padding-bottom:3rem;max-width:1450px}
+.sr-admin h1 {margin:.75rem 0;font-size:1.9rem}.sr-admin h1 small{font-size:.85rem;color:#687580}
+.sr-toolbar,.sr-tabs,.sr-line {display:flex;align-items:center;flex-wrap:wrap;gap:.55rem;margin:.75rem 0}
+.sr-toolbar label{margin:0}.sr-admin #sr-tabs {display:flex;flex-wrap:wrap;gap:.4rem;border-bottom:1px solid #c8d0d6;padding-bottom:.7rem;margin:1.1rem 0}
+.sr-admin section{min-height:12rem}.sr-admin input:not([type=checkbox]),.sr-admin select{max-width:100%;padding:.4rem .55rem;border:1px solid #aeb8bf;border-radius:4px;background:white;color:#18242e}
+.sr-admin .sr-table {overflow-x:auto;margin:1rem 0}.sr-admin table {width:100%;border-collapse:collapse;font-size:.92rem}.sr-admin th,.sr-admin td{padding:.45rem .6rem;border-bottom:1px solid #d5dce1;text-align:left;vertical-align:middle}.sr-admin th{white-space:nowrap;background:#e8edf0;color:#263642}.sr-admin td input[type=number]{width:7.3rem}.sr-admin td input[type=text]{min-width:9rem;width:100%}.sr-admin td select{max-width:24rem}.sr-admin label.sr-check{display:block;margin:.7rem 0}.sr-admin input[type=checkbox]{margin-right:.45rem}.sr-admin .sr-muted{color:#65717b;font-size:.9rem}.sr-admin .sr-warn{color:#9e3f12}.sr-admin #sr-message{white-space:pre-wrap;overflow-wrap:anywhere;min-height:1.6em}.sr-admin .sr-focus{outline:2px solid #4986bf;outline-offset:-2px}.sr-admin .sr-matrix-cell{min-width:12rem}.sr-admin .sr-matrix-cell small{display:block}.sr-admin .sr-actions{white-space:nowrap}.sr-admin .sr-actions button{margin:0 .2rem .2rem 0}.sr-admin .sr-stat{border:1px solid #ccd4da;border-radius:4px;padding:.7rem;margin:.4rem 0}.sr-admin .sr-field{display:block;margin:.7rem 0}.sr-admin .sr-field select{display:block;margin-top:.3rem}.sr-admin .sr-error{color:#b32028}.sr-admin button:disabled{opacity:.55}
+/* Keep wide inventory/matrix tables inside their own accessible scroll region. */
+.sr-admin {box-sizing:border-box;width:100%;min-width:0}
+.sr-admin .sr-table {max-width:100%;overscroll-behavior-x:contain;touch-action:pan-x pan-y}
+.sr-admin .sr-table:focus-visible {outline:2px solid #4986bf;outline-offset:2px}
+.sr-admin button,.sr-admin input,.sr-admin select {min-height:36px}
+.sr-admin input[type=checkbox]{min-height:0;width:1.1rem;height:1.1rem}
+@media (max-width: 700px){
+ .sr-admin{padding: .75rem .65rem 2rem}.sr-admin h1{font-size:1.45rem}
+ .sr-admin .sr-toolbar,.sr-admin #sr-tabs{gap:.35rem}
+ .sr-admin .sr-toolbar>*{flex:1 1 43%;white-space:normal;text-align:center}
+ .sr-admin #sr-tabs button{flex:1 1 43%;white-space:normal;min-height:44px}
+ .sr-admin .sr-table input,.sr-admin .sr-table select{font-size:16px;min-height:44px}
+ .sr-admin .sr-table input[type=checkbox]{min-height:0}
+ .sr-admin .sr-field select{width:100%;font-size:16px;min-height:44px}
+ .sr-admin .sr-actions button{min-width:44px;min-height:44px}
+}

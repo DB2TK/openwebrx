@@ -227,6 +227,10 @@ class Router(object):
             StaticRoute("/broadcast", ClientController, method="POST", options={"action": "broadcast"}),
         ]
 
+        # Extension route registration (proposed upstream hook).
+        from owrx.smart_receiver.admin import routes
+        self.routes.extend(routes(StaticRoute))
+
     def find_route(self, request):
         for r in self.routes:
             if r.matches(request):
