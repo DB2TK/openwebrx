@@ -14,8 +14,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
       - name: Fetch and authenticate by pinned SHA256
@@ -31,7 +31,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/dl0ptb/output"
           python tools/build_dl0ptb_deb.py "$RUNNER_TEMP/dl0ptb/original.deb" "$RUNNER_TEMP/dl0ptb/output/openwebrx_1.2.134+dl0ptb.2_all.deb"
           (cd "$RUNNER_TEMP/dl0ptb/output" && sha256sum *.deb > SHA256SUMS)
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: dl0ptb-update2-deb
           path: ${{ runner.temp }}/dl0ptb/output/
